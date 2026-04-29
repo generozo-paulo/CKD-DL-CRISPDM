@@ -1,0 +1,23 @@
+# Core Data Science e Machine Learning
+numpy>=1.24.3
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Deep Learning (usaremos TensorFlow/Keras conforme o guia)
+tensorflow>=2.13.0
+
+# Processamento de Imagens
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Visualização de Dados e Métricas
+matplotlib>=3.7.0
+seaborn>=0.12.2
+
+# Ambiente de Desenvolvimento e Exploração
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# Deploy (Para a última fase do CRISP-DM)
+streamlit>=1.26.0
+gradio>=3.40.0

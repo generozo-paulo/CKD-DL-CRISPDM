@@ -1,0 +1,7 @@
+archive.zip
+venv/
+dataset/
+Kindey_Stone_Dataset/
+*.h5
+*.keras
+__pycache__/
